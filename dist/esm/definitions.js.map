@@ -1,0 +1,1 @@
+{"version":3,"file":"definitions.js","sourceRoot":"","sources":["../../src/definitions.ts"],"names":[],"mappings":"","sourcesContent":["export interface RawHttpPlugin {\n  postFile(options: {\n    url: string;\n    filePath: string;\n    headers?: Record<string, string>;\n  }): Promise<{ status: number; data: string }>;\n}"]}

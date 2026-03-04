@@ -1,0 +1,48 @@
+{
+  "api": {
+    "name": "RawHttpPlugin",
+    "slug": "rawhttpplugin",
+    "docs": "",
+    "tags": [],
+    "methods": [
+      {
+        "name": "postFile",
+        "signature": "(options: { url: string; filePath: string; headers?: Record<string, string>; }) => Promise<{ status: number; data: string; }>",
+        "parameters": [
+          {
+            "name": "options",
+            "docs": "",
+            "type": "{ url: string; filePath: string; headers?: Record<string, string> | undefined; }"
+          }
+        ],
+        "returns": "Promise<{ status: number; data: string; }>",
+        "tags": [],
+        "docs": "",
+        "complexTypes": [
+          "Record"
+        ],
+        "slug": "postfile"
+      }
+    ],
+    "properties": []
+  },
+  "interfaces": [],
+  "enums": [],
+  "typeAliases": [
+    {
+      "name": "Record",
+      "slug": "record",
+      "docs": "Construct a type with a set of properties K of type T",
+      "types": [
+        {
+          "text": "{\r\n    [P in K]: T;\r\n}",
+          "complexTypes": [
+            "K",
+            "T"
+          ]
+        }
+      ]
+    }
+  ],
+  "pluginConfigs": []
+}

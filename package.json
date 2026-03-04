@@ -1,6 +1,6 @@
 {
   "name": "capacitor-raw-http",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Capacitor plugin for posting raw binary file data via native HTTP",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",
@@ -62,7 +62,7 @@
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
-    "@capacitor/core": ">=8.0.0"
+    "@capacitor/core": ">=7.0.0"
   },
   "prettier": "@ionic/prettier-config",
   "swiftlint": "@ionic/swiftlint-config",
